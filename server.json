@@ -1,0 +1,68 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.ludport/ludport",
+  "title": "Ludport: multiplayer for games",
+  "description": "Add online multiplayer to your browser game: real-time rooms, lobbies, leaderboards, game hosting.",
+  "version": "1.0.0",
+  "websiteUrl": "https://ludport.com/mcp/",
+  "icons": [
+    {
+      "src": "https://ludport.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://ludport.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.ludport.com/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "categories": [
+        "gaming",
+        "developer-tools"
+      ],
+      "keywords": [
+        "gaming",
+        "games",
+        "multiplayer",
+        "online multiplayer",
+        "real-time",
+        "game development",
+        "gamedev",
+        "browser games",
+        "html5 games",
+        "javascript",
+        "phaser",
+        "threejs",
+        "game server",
+        "game backend",
+        "game hosting",
+        "websocket",
+        "lobbies",
+        "matchmaking",
+        "leaderboards",
+        "ios",
+        "android",
+        "psp homebrew"
+      ],
+      "documentation": "https://docs.ludport.com",
+      "support": "https://docs.ludport.com/help/troubleshooting/#contact-support"
+    }
+  },
+  "repository": {
+    "url": "https://github.com/Baboon-Labs/ludport-mcp",
+    "source": "github"
+  }
+}
