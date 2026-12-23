@@ -71,9 +71,8 @@ The server has more tools; your agent lists them after you connect.
 
 - **Browser games** in JavaScript, for example with Phaser, three.js, React or plain canvas
 - **iPhone, iPad, Mac and Android apps** (experimental)
+- **Godot 4 games** (experimental)
 - **PSP homebrew** in C
-
-Unity and Godot are planned, not available yet.
 
 ## Links
 

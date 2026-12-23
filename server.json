@@ -9,16 +9,12 @@
     {
       "src": "https://ludport.com/icon-512.png",
       "mimeType": "image/png",
-      "sizes": [
-        "512x512"
-      ]
+      "sizes": ["512x512"]
     },
     {
       "src": "https://ludport.com/favicon.svg",
       "mimeType": "image/svg+xml",
-      "sizes": [
-        "any"
-      ]
+      "sizes": ["any"]
     }
   ],
   "remotes": [
@@ -29,10 +25,7 @@
   ],
   "_meta": {
     "io.modelcontextprotocol.registry/publisher-provided": {
-      "categories": [
-        "gaming",
-        "developer-tools"
-      ],
+      "categories": ["gaming", "developer-tools"],
       "keywords": [
         "gaming",
         "games",
